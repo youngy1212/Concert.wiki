@@ -164,7 +164,7 @@ SAGA 패턴은 크게 코레오그래피 기반 사가와 오케스트레이션 
   - 마이크로 서비스간 순환 종속성이 발생할 수 있다.
   - 각 마이크로 서비스가 서로를 알고 있는 구조로, 결합도가 높다.
 
-![img.png](img/Choreography_SAGA.png)
+![Choreography_SAGA](https://github.com/user-attachments/assets/86be96bc-eabf-42f5-a6fd-954cc4b04322)
 
 ### 오케스트레이션 기반 사가 (Orchestration-based Saga)
 - 중앙 집중된 Saga Orchestrator가 SAGA 참여자들에게 어떤 로컬 트랜잭션을 실행해야하는지 알려주는 방식이다. 
@@ -178,7 +178,7 @@ SAGA 패턴은 크게 코레오그래피 기반 사가와 오케스트레이션 
   - 오케스트레이터에 중앙 집중되어 단일장애지점(SOPF)가 될 수 있다.
   - 같은 이유로 확장성과 유연성이 낮다.
 
-![img.png](img/Orchestration_SAGA.png)
+![Orchestration_SAGA](https://github.com/user-attachments/assets/633e7a1d-1021-400c-abc8-66a7ef93594b)
 
 ### SAGA 패턴 적용 
 - 왜 결제 실패시에는 보상트랜잭션을 사용하지 않았나?
